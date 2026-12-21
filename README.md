@@ -366,6 +366,5 @@ The commands are illustrative; adapt the file list, simulator/UVM setup and test
 
 ## Reference and Attribution
 
-This repository documents the verification implementation developed for the UART IP verification final project. The functional reference is *UART IP Design Specification, Version 2.0* (ICTC, 2024). All architectural diagrams in this README are original representations of the SystemVerilog/UVM component connectivity and transaction flows.
-
-The DUT is treated as a black box; only material that is authorized for public distribution should be included in the repository.
+This repository presents the final project completed by Tran Hoang An Ngo as part of the Design Verification course at ICTC. All diagrams in this README were created by Chat GPT support based on the SystemVerilog/UVM implementation to illustrate the testbench architecture and transaction flows.
+*** The DUT is treated as a black box; only material that is authorized for public distribution should be included in the repository.
