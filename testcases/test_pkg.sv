@@ -1,5 +1,5 @@
-`ifndef GUARD_TEST__SV
-`define GUADR_TEST__SV
+`ifndef TESTCASE_PKG_SV
+`define TESTCASE_PKG_SV
 
 package test_pkg;
 	import uvm_pkg::*;
