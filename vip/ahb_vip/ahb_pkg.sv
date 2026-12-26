@@ -3,6 +3,7 @@
 package ahb_pkg;
     import uvm_pkg::*;
 
+    `include "ahb_assertion.sv"
     `include "ahb_transaction.sv"
     `include "ahb_sequencer.sv"
     `include "ahb_driver.sv"
