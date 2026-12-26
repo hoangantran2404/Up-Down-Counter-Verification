@@ -12,6 +12,8 @@ module testbench;
     ahb_if ahb_vif();
     intr_if intr_vif();
 
+    ahb_assertion ahb_sva(ahb_vif);
+
     uart_top dut(
         //AHB interface
         .HCLK(ahb_vif.HCLK),
