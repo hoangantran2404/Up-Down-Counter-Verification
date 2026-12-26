@@ -36,7 +36,7 @@ class scoreboard extends uvm_scoreboard;
         }
         cp_osm: coverpoint cfg.OSM_SEL{
             bins mode_16 = {configuration::MODE_16};
-            bins mode_13 = {configuration::MODE_13}
+            bins mode_13 = {configuration::MODE_13};
         }
         cp_baudrate: coverpoint cfg.BAUDRATE{
             bins baud_2400 = {2400};
