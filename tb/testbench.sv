@@ -29,6 +29,7 @@ module testbench;
         .HREADYOUT(ahb_vif.HREADYOUT),
         .HRDATA(ahb_vif.HRDATA),
         .HRESP(ahb_vif.HRESP),
+        .HMASTLOCK(ahb_vif.HMASTLOCK),
         //UART interface
         .uart_rxd(uart_vif.uart_rxd),
         .uart_txd(uart_vif.uart_txd),
